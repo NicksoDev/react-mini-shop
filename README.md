@@ -1,3 +1,7 @@
+# 🛒 Mini Shop (React E-commerce)
+
+**🌍 Live Demo:** https://react-mini-shop-pied.vercel.app/
+
 A simple and clean E-commerce web application built with React and Tailwind CSS.
 
 ## ✨ Features
